@@ -47,6 +47,9 @@ const config = {
           DEFAULT: 'hsl(var(--card))',
           foreground: 'hsl(var(--card-foreground))',
         },
+        // HobbyFind brand tokens
+        main: '#222222',
+        surface: '#F7F7F7',
       },
       borderRadius: {
         lg: 'var(--radius)',
